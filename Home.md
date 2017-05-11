@@ -9,37 +9,47 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ![](https://en.wikipedia.org/wiki/FreeCol#/media/File:Freecol_Ship.png)
 
 ## Final Project – (FreeCol) Improving the Quality of a Large, Open-Source Software Project
+### Software Quality Assurance Plan
 
-Software Quality Assurance Plan
+**Version: (1)	Date: 05/10/2017**
 
-Version: (n)	Date: (mm/dd/yyyy)
- 
-
-Document History and Distribution
+**Document History and Distribution**
 
 
+## 1.	Revision History
+------------------------
 
-1.	Revision History
-
-Revision #	Revision Date	Description of Change	Author
 			
 			
 			
 			
 			
 			
- 
-TABLE OF CONTENTS
+| Revision #	| Revision Date	|Description of Change	| Author |
+| ------------- |:-------------:| ---------------------:|:------:|
+| 		|		|			|	 |
+| 		|		|  			|	 |
+| 		|		|    		   	| 	 |
 
-1.	INTRODUCTION	1
-2.	TEST ITEMS	2
-3. FEATURES TO BE TESTED	3
-4.  FEATURES NOT TO BE TESTED	3
-5.  APPROACH	3
-6.  PASS / FAIL CRITERIA	5
-7. TESTING PROCESS	5
-8. ENVIRONMENTAL REQUIREMENTS	6
-9. CHANGE MANAGEMENT PROCEDURES	7
+### TABLE OF CONTENTS
+
+**1. INTRODUCTION..................................................1**
+
+**2. TEST ITEMS.........................................................2**
+
+**3. FEATURES TO BE TESTED............................3**
+
+**4. FEATURES NOT TO BE TESTED..................3**
+
+**5. APPROACH.........................................................3**
+
+**6. PASS / FAIL CRITERIA.....................................5**
+
+**7. TESTING PROCESS.........................................5**
+
+**8. ENVIRONMENTAL REQUIREMENTS...........6**
+
+**9. CHANGE MANAGEMENT PROCEDURES..7**
 	
 
 
@@ -51,11 +61,8 @@ TABLE OF CONTENTS
 
 
  
-1.	INTRODUCTION
+# 1.	INTRODUCTION
 
-(NOTE 1: THE SOFTWARE TEST PLAN GUIDELINES WERE DERIVED AND DEVELOPED FROM IEEE STANDARD FOR SOFTWARE TEST DOCUMENTATION (829-1998)). 
-
-(Note 2: The ordering of Software Test Plan (STP) elements is not meant to imply that the sections or subsections must be developed or presented in that order. The order of presentation is intended for ease of use, not as a guide to preparing the various elements of the Software Test Plan. If some or all of the content of a section is in another document, then a reference to that material may be listed in place of the corresponding content.)
 
 The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP.
 
