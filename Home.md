@@ -6,7 +6,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 ## Jamaican Hopscotch Mafia: Part IV
 
-![](https://en.wikipedia.org/wiki/FreeCol#/media/File:Freecol_Ship.png)
+![FreeCol_Ship](https://upload.wikimedia.org/wikipedia/commons/e/ec/FreeCol_Splash.jpg)
 
 ## Final Project – (FreeCol) Improving the Quality of a Large, Open-Source Software Project
 ### Software Quality Assurance Plan
