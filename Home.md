@@ -29,7 +29,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | ------------- |:-------------:| -----------------------------:|:---------------:|
 | 	1	| 5/11/2017	| Created Wiki			| Alfredo Guillen |
 | 	2	| 5/11/2017	| Formatted Wiki to Markdown	| Alfredo Guillen |
-| 	3	| 5/13/2017	| Added onto sections 4 & 5	| Andrew Shin	  |
+| 	3	| 5/13/2017	| Added onto sections 4,5,8	| Andrew Shin	  |
 
 ### TABLE OF CONTENTS
 
