@@ -149,28 +149,44 @@ The InGameController.java is our top priority as it is around 5,000 lines of cod
 &ensp;&ensp; _(For each level of testing there should be a test plan and the appropriate set of deliverables. Identify the inputs required for each type of test. Specify the source of the input. Also, identify the outputs from each type of testing and specify the purpose and format for each test output. Specify the minimum degree of comprehensiveness desired. Identify the techniques that will be used to judge the comprehensiveness of the testing effort. Specify any additional completion criteria (e.g., error frequency). The techniques to be used to trace requirements should also be specified.)_
 
 ## &ensp; 5.1 Component Testing 
-&ensp;&ensp;&ensp;&ensp; _(Testing conducted to verify the implementation of the design for one software element (e.g., unit, module) or a collection of software elements. Sometimes called unit testing. The purpose of component testing is to ensure that the program logic is complete and correct and ensuring that the component works as designed.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing conducted to verify the implementation of the design for one software element (e.g., unit, module) or a collection of software elements. Sometimes called unit testing. The purpose of component testing is to ensure that the program logic is complete and correct and ensuring that the component works as designed.)
+
+**If a change is made to a method, or a method is added, then we will test these methods through JUnit tests to ensure that functionality will remain as intended.**_
  
 ## &ensp; 5.2 Integration Testing 
-&ensp;&ensp;&ensp;&ensp; _(Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)
+
+**We will ensure that the application performs as it did previously. Along with running all unit tests against the software, we will also run the games on the development computers to see if it will run better or identically to how it was before we made any changes.**_
 
 ## &ensp; 5.3 Interface Testing 
-&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)**There is nothing outside the application boundary as this is a standalone application, so other systems do not depend on this application.**_
+&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)  
+
+**There is nothing outside the application boundary as this is a standalone application, so other systems do not depend on this application.**_
 	
 ## &ensp; 5.4 Security Testing
-&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application systems control and auditability features of the application are functional.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application systems control and auditability features of the application are functional.)
+
+**No changes to how the application implements networking will be made. We can only ensure that the security will perform identically to how the application was before we had started working on it.**_
 
 ## &ensp; 5.5 Performance Testing
-&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability))._
+&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability)).
+
+**Since there are no customers that are expecting this application, we can only ensure that the application will perform better or identically to how it was before we had started working on it.**_
 
 ## &ensp; 5.6 Regression Testing
-&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)**Testing will be done through JUnit unit tests. We will run our changes against the previous unit tests that are already existing in the project to see if our new changes fail with these tests.**_
+&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)  
+
+**Testing will be done through JUnit unit tests. We will run our changes against the previous unit tests that are already existing in the project to see if our new changes fail with these tests.**_
 
 ## &ensp; 5.7 Acceptance Testing
-&ensp;&ensp;&ensp;&ensp; _(Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)  
+
+**Since there are specific customer we are releasing this application to, the application will be determined if it will be made available to the general public if performs as intended or identically to how it was before it was worked on by us.**_
 
 ## &ensp; 5.8 Beta Testing
-&ensp;&ensp;&ensp;&ensp; _(Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)  
+
+**New changes will be tested by running the game and playing the game as intended.**_
 		
 
 # 6.  PASS / FAIL CRITERIA
