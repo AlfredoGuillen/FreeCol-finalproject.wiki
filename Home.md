@@ -155,7 +155,7 @@ The InGameController.java is our top priority as it is around 5,000 lines of cod
 &ensp;&ensp;&ensp;&ensp; _(Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)_
 
 ## &ensp; 5.3 Interface Testing 
-&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)**There is nothing outside the application boundary as this is a standalone application, so other systems do not depend on this application.**_
 	
 ## &ensp; 5.4 Security Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application systems control and auditability features of the application are functional.)_
@@ -164,7 +164,7 @@ The InGameController.java is our top priority as it is around 5,000 lines of cod
 &ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability))._
 
 ## &ensp; 5.6 Regression Testing
-&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)_
+&ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)**Testing will be done through JUnit unit tests. We will run our changes against the previous unit tests that are already existing in the project to see if our new changes fail with these tests.**_
 
 ## &ensp; 5.7 Acceptance Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)_
@@ -195,7 +195,7 @@ The InGameController.java is our top priority as it is around 5,000 lines of cod
 &ensp;&ensp;&ensp;&ensp; _(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
 
 ## &ensp; 7.3 Responsibilities
-&ensp;&ensp;&ensp;&ensp; _(Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.)_
+&ensp;&ensp;&ensp;&ensp; _(Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.) _
 
 ## &ensp; 7.4 Resources
 &ensp;&ensp;&ensp;&ensp; _(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
@@ -209,10 +209,18 @@ The InGameController.java is our top priority as it is around 5,000 lines of cod
 &ensp;&ensp; _(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.)_
 
 ## &ensp; 8.1 Hardware
-&ensp;&ensp;&ensp;&ensp; _(Identify the computer hardware and network requirements needed to complete test activities.)_
+&ensp;&ensp;&ensp;&ensp; _FreeCol requires at least 256 MB memory, although some systems slow
+down badly and require 512MB. FreeCol works best with a screen resolution
+of at least 1024x768 pixels. It is also possible to play the game with
+a screen resolution of 1024x600 pixels, although some panels will look a bit
+cramped. You can play the game with an even smaller screen, but is not supported._
 
 ## &ensp; 8.2 Software
-&ensp;&ensp;&ensp;&ensp; _(Identify the software requirements needed to complete testing activities.)_
+&ensp;&ensp;&ensp;&ensp; _FreeCol is written in Java. In order to run, it requires a Java Virtual Machine.
+FreeCol should run on any platform on which a Java Virtual Machine
+compatible with Sun Java 8 or higher is available.
+FreeCol is known to work with Oracle Java and OpenJDK. FreeCol is
+known to run on recent versions of Windows, Linux, and Mac OS X._
 
 ## &ensp; 8.3 Security
 &ensp;&ensp;&ensp;&ensp; _(Identify the testing environment security and asset protection requirements.)_
