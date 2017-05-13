@@ -11,7 +11,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## Final Project – (FreeCol) Improving the Quality of a Large, Open-Source Software Project
 ### Software Quality Assurance Plan
 
-**Version: (1)	Date: 05/10/2017**
+**Version: (4)	Date: 05/13/2017**
 
 **Document History and Distribution**
 
@@ -30,6 +30,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	1	| 5/11/2017	| Created Wiki			| Alfredo Guillen |
 | 	2	| 5/11/2017	| Formatted Wiki to Markdown	| Alfredo Guillen |
 | 	3	| 5/13/2017	| Added onto sections 4,5,8	| Andrew Shin	  |
+| 	4	| 5/13/2017	| Added 2.1 			| Alfredo Guillen |
 
 ### TABLE OF CONTENTS
 
