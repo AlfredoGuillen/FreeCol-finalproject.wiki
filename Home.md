@@ -227,18 +227,18 @@ The InGameController.java is our top priority as it is around 5,000 lines of cod
 &ensp;&ensp; _(Specify both the necessary and desired properties of the test environment including the physical characteristics, communications, mode of usage, and testing supplies. Also provide the levels of security required to perform test activities. Identify special test tools needed and other testing needs (space, machine time, and stationary supplies. Identify the source of all needs that is not currently available to the test group.)_
 
 ## &ensp; 8.1 Hardware
-&ensp;&ensp;&ensp;&ensp; _FreeCol requires at least 256 MB memory, although some systems slow
-down badly and require 512MB. FreeCol works best with a screen resolution
-of at least 1024x768 pixels. It is also possible to play the game with
-a screen resolution of 1024x600 pixels, although some panels will look a bit
-cramped. You can play the game with an even smaller screen, but is not supported._
+&ensp;&ensp;&ensp;&ensp; _**FreeCol requires at least 256 MB memory, although some systems slow**
+**down badly and require 512MB. FreeCol works best with a screen resolution**
+**of at least 1024x768 pixels. It is also possible to play the game with**
+**a screen resolution of 1024x600 pixels, although some panels will look a bit**
+**cramped. You can play the game with an even smaller screen, but is not supported.**_
 
 ## &ensp; 8.2 Software
-&ensp;&ensp;&ensp;&ensp; _FreeCol is written in Java. In order to run, it requires a Java Virtual Machine.
-FreeCol should run on any platform on which a Java Virtual Machine
-compatible with Sun Java 8 or higher is available.
-FreeCol is known to work with Oracle Java and OpenJDK. FreeCol is
-known to run on recent versions of Windows, Linux, and Mac OS X._
+&ensp;&ensp;&ensp;&ensp; _**FreeCol is written in Java. In order to run, it requires a Java Virtual Machine.**
+**FreeCol should run on any platform on which a Java Virtual Machine**
+**compatible with Sun Java 8 or higher is available.**
+**FreeCol is known to work with Oracle Java and OpenJDK. FreeCol is**
+**known to run on recent versions of Windows, Linux, and Mac OS X.**_
 
 ## &ensp; 8.3 Security
 &ensp;&ensp;&ensp;&ensp; _(Identify the testing environment security and asset protection requirements.)_
