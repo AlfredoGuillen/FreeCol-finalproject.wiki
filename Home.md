@@ -126,12 +126,14 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 2.1 Program Modules 
 &ensp;&ensp;&ensp;&ensp; _(Outline testing to be performed by the developer for each module being built.)_
 
-All modules being edited fall under the _net.sf.freecol.client.control_ package.
-In this package, we're putting classes whose primary function involves network connectivity on a lower priority: 
-* PreGameInputHandler.java
-* ConnectController.java
+**All developers are solely editing .java files found in packages under the src folder. We'll be ignoring net.sf.freecol.server packages for improvements as testing changes would be costly since they involve network interactions.**
 
-The InGameController.java is our top priority as it is around 5,000 lines of code.
+**The primary package we are concerned in testing falls under the _net.sf.freecol.client.control_ package.**
+**In this package, we're putting classes whose primary function involves network connectivity on a lower priority:**
+* **PreGameInputHandler.java**
+* **ConnectController.java**
+
+**The InGameController.java is our top priority class in this package. as it is around 5,000 lines of code.**
 		
 ## &ensp; 2.2 User Procedures 
 &ensp;&ensp;&ensp;&ensp; _(Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)_
