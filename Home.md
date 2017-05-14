@@ -216,8 +216,12 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 7.2 Testing Tasks
 &ensp;&ensp;&ensp;&ensp; _(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
 
+**Functionality will be properly tested before and after a change has been implemented. Results from testing will be reported in the issue tracker.**
+
 ## &ensp; 7.3 Responsibilities
 &ensp;&ensp;&ensp;&ensp; _(Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.) _
+
+**Developers will be designing, executing, witnessing, checking, and resolving all test activities if applicable.**
 
 ## &ensp; 7.4 Resources
 &ensp;&ensp;&ensp;&ensp; _(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
