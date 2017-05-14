@@ -256,8 +256,8 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 &ensp;&ensp; _(Identify the software test plan change management process. Define the change initiation, change review, and change authorization process.)_
 
-**Given the size of the team, each team member has the authority to introduce and implement changes as they see fit. The procedure for any changes to the project will be as follows:
+**Given the size of the team, each team member has the authority to introduce and implement changes as they see fit. The procedure for any changes to the project will be as follows:**
 
-1. A GitHub issue is opened for the change.
-2. The change is implemented.
-3. The GitHub issue is closed.**
+**1. A GitHub issue is opened for the change.**
+**2. The change is implemented.**
+**3. The GitHub issue is closed.**
