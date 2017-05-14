@@ -31,7 +31,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	2	| 5/11/2017	| Formatted Wiki to Markdown	| Alfredo Guillen |
 | 	3	| 5/13/2017	| Added onto sections 4,5,8	| Andrew Shin	  |
 | 	4	| 5/13/2017	| Added 2.1 			| Alfredo Guillen |
-| 	5	| 5/13/2017	| Added 9 			| EJ Reilly       |
+| 	5	| 5/14/2017	| Added 9 			| EJ Reilly       |
 
 ### TABLE OF CONTENTS
 
