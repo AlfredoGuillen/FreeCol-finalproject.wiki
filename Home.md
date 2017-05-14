@@ -222,6 +222,8 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 7.4 Resources
 &ensp;&ensp;&ensp;&ensp; _(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
 
+**All developers will be using Eclipse to code and test the application. All developers are responsible for finding bugs and areas where enhancements can be made. Developers will also be expected to document their changes and findings.**
+
 ## &ensp; 7.5 Schedule
 &ensp;&ensp;&ensp;&ensp; _(Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)_
 
@@ -247,11 +249,17 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 8.3 Security
 &ensp;&ensp;&ensp;&ensp; _(Identify the testing environment security and asset protection requirements.)_
 
+**The code for the project along with any changes made will be hosted on a private Git repository that only developers will have access to.**
+
 ## &ensp; 8.4 Tools
 &ensp;&ensp;&ensp;&ensp; _(Identify the special software tools, techniques, and methodologies employed in the testing efforts. The purpose and use of each tool shall be described. Plans for the acquisition, training, support, and qualification for each tool or technique.)_
 
+**The primary unit testing tool we will use is JUnit. We will also use Eclipse plugins such as FindBugs, CodePro, JDeodorant, as means to find where bugs can be fixed and enhanced can be made.**
+
 ## &ensp; 8.5 Risks and Assumptions
 &ensp;&ensp;&ensp;&ensp; _(Identify significant constraints on testing such as test item availability, test resource availability, and time constraints. Identify the risks and assumptions associated with testing tasks including schedule, resources, approach and documentation. Specify a contingency plan for each risk factor.)_
+
+**A constraint for the team would be that team members have limited knowledge of the game and how it functions. Risks would be changing something in the code that could negatively impact the functionality of the game. The deadline of a month after the project was received is another constraint. Tests that were included with the project is also limited or sparse.**
 
 # 9. CHANGE MANAGEMENT PROCEDURES
 
