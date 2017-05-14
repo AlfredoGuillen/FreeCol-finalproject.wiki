@@ -258,6 +258,6 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 **Given the size of the team, each team member has the authority to introduce and implement changes as they see fit. The procedure for any changes to the project will be as follows:**
 
-**1. A GitHub issue is opened for the change.**
-**2. The change is implemented.**
-**3. The GitHub issue is closed.**
+**1. A GitHub issue is opened for the change.**  
+**2. The change is implemented.**  
+**3. The GitHub issue is closed.**  
