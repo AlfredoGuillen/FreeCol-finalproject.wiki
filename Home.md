@@ -228,8 +228,8 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 7.5 Schedule
 &ensp;&ensp;&ensp;&ensp; _(Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)_
 
-| Target Date	|                   Task                |
-|:-------------:| -------------------------------------:|
+| Target Date	| Task                                  |
+|:-------------:|:-------------------------------------:|
 | 5/3/2017	| Setup Project Repository/Wiki	        |
 | 5/4/2017	| Get Familiarized with Project	        |
 | 5/6/2017	| Identify/Prioritize Test Items	|
