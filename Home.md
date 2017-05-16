@@ -75,7 +75,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 1.1 Objectives 
 &ensp;&ensp;&ensp;&ensp; _(Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.)_  
 
-**The goal is to improve the quality of the application. The way we accomplish this is by first seeing how the game works, and then analyzing the code for particular feature one at a time. We will be approaching this in a 'bottom-up' way, meaning that we will look how small pieces of code will produce a result. We will improve the quality of the application by fixing any bugs or code smells that we can find. By doing this, we will strengthen the code to have it such that the code will is readable and reliable.**  
+&ensp;&ensp; **The goal is to improve the quality of the application. The way we accomplish this is by first seeing how the game works, and then analyzing the code for particular feature one at a time. We will be approaching this in a 'bottom-up' way, meaning that we will look how small pieces of code will produce a result. We will improve the quality of the application by fixing any bugs or code smells that we can find. By doing this, we will strengthen the code to have it such that the code will is readable and reliable.**  
 
 **Another major goal would be to implement a new feature for the game. A feature that we think will improve the game and make it more enjoyable for the user.**  
 
