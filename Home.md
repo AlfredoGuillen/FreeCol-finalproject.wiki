@@ -140,21 +140,17 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 2.1 Program Modules 
 &ensp;&ensp;&ensp;&ensp; _(Outline testing to be performed by the developer for each module being built.)_
 
-**All developers are solely editing .java files found in packages under the src folder. We'll be ignoring net.sf.freecol.server packages for improvements as testing changes would be costly since they involve network interactions.**
-
-
-		
-## &ensp; 2.2 User Procedures 
-&ensp;&ensp;&ensp;&ensp; _(Describe the testing to be performed on all user documentation to ensure that it is correct, complete, and comprehensive.)_
+&ensp;&ensp; **All developers are solely editing .java files found in packages under the src folder. We'll be ignoring net.sf.freecol.server packages for improvements as testing changes would be costly since they involve network interactions.**
 
 # 3. FEATURES TO BE TESTED
-&ensp;&ensp; _(Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)_
-	
+&ensp;&ensp; _(Identify all software features and combinations of software features to be tested. Identify the test design specifications associated with each feature and each combination of features.)_  
+
+&ensp;&ensp; **The team will test anything that we create changes or enhancements to.**
 
 # 4.  FEATURES NOT TO BE TESTED
 &ensp;&ensp; _(Identify all features and specific combinations of features that will not be tested along with the reasons.)_  
 
-**We will not be modifying any of the game's existing networking capabilities. We will also not modify any of the game's models and assets.**
+&ensp;&ensp; **We will not be modifying any of the game's existing networking capabilities. We will also not modify any of the game's models and assets.**
 		
 # 5.  APPROACH
 &ensp;&ensp; _(Describe the overall approaches to testing. The approach should be described in sufficient detail to permit identification of the major testing tasks and estimation of the time required to do each task. Identify the types of testing to be performed along with the methods and criteria to be used in performing test activities. Describe the specific methods and procedures for each type of testing. Define the detailed criteria for evaluating the test results.)_
@@ -164,42 +160,42 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 5.1 Component Testing 
 &ensp;&ensp;&ensp;&ensp; _(Testing conducted to verify the implementation of the design for one software element (e.g., unit, module) or a collection of software elements. Sometimes called unit testing. The purpose of component testing is to ensure that the program logic is complete and correct and ensuring that the component works as designed.)_
 
-**If a change is made to a method, or a method is added, then we will test these methods through JUnit tests to ensure that functionality will remain as intended.**
+&ensp;&ensp;**If a change is made to a method, or a method is added, then we will test these methods through JUnit tests to ensure that functionality will remain as intended.**
  
 ## &ensp; 5.2 Integration Testing 
 &ensp;&ensp;&ensp;&ensp; _(Testing conducted in which software elements, hardware elements, or both are combined and tested until the entire system has been integrated. The purpose of integration testing is to ensure that design objectives are met and ensures that the software, as a complete entity, complies with operational requirements. Integration testing is also called System Testing.)_
 
-**We will ensure that the application performs as it did previously. Along with running all unit tests against the software, we will also run the games on the development computers to see if it will run better or identically to how it was before we made any changes.**
+&ensp;&ensp;**We will ensure that the application performs as it did previously. Along with running all unit tests against the software, we will also run the games on the development computers to see if it will run better or identically to how it was before we made any changes.**
 
 ## &ensp; 5.3 Interface Testing 
 &ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application operates efficiently and effectively outside the application boundary with all interface systems.)_  
 
-**There is nothing outside the application boundary as this is a standalone application, so other systems do not depend on this application.**
+&ensp;&ensp;**There is nothing outside the application boundary as this is a standalone application, so other systems do not depend on this application.**
 	
 ## &ensp; 5.4 Security Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that the application systems control and auditability features of the application are functional.)_  
 
-**No changes to how the application implements networking will be made. We can only ensure that the security will perform identically to how the application was before we had started working on it.**
+&ensp;&ensp;**No changes to how the application implements networking will be made. We can only ensure that the security will perform identically to how the application was before we had started working on it.**
 
 ## &ensp; 5.5 Performance Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that the application performs to customer expectations (response time, availability, portability, and scalability))._  
 
-**Since there are no customers that are expecting this application, we can only ensure that the application will perform better or identically to how it was before we had started working on it.**
+&ensp;&ensp;**Since there are no customers that are expecting this application, we can only ensure that the application will perform better or identically to how it was before we had started working on it.**
 
 ## &ensp; 5.6 Regression Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing done to ensure that that applied changes to the application have not adversely affected previously tested functionality.)_  
 
-**Testing will be done through JUnit unit tests. We will run our changes against the previous unit tests that are already existing in the project to see if our new changes fail with these tests.**
+&ensp;&ensp;**Testing will be done through JUnit unit tests. We will run our changes against the previous unit tests that are already existing in the project to see if our new changes fail with these tests.**
 
 ## &ensp; 5.7 Acceptance Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing conducted to determine whether or not a system satisfies the acceptance criteria and to enable the customer to determine whether or not to accept the system. Acceptance testing ensures that customer requirements' objectives are met and that all components are correctly included in a customer package.)_  
 
-**Since there are specific customer we are releasing this application to, the application will be determined if it will be made available to the general public if performs as intended or identically to how it was before it was worked on by us.**
+&ensp;&ensp;**Since there are specific customer we are releasing this application to, the application will be determined if it will be made available to the general public if performs as intended or identically to how it was before it was worked on by us.**
 
 ## &ensp; 5.8 Beta Testing
 &ensp;&ensp;&ensp;&ensp; _(Testing, done by the customer, using a pre-release version of the product to verify and validate that the system meets business functional requirements. The purpose of beta testing is to detect application faults, failures, and defects.)_  
 
-**New changes will be tested by running the game and playing the game as intended.**
+&ensp;&ensp;**New changes will be tested by running the game and playing the game as intended.**
 		
 
 # 6.  PASS / FAIL CRITERIA
@@ -223,17 +219,17 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 7.2 Testing Tasks
 &ensp;&ensp;&ensp;&ensp; _(Identify the set of tasks necessary to prepare for and perform testing activities. Identify all intertask dependencies and any specific skills required.)_
 
-**Functionality will be properly tested before and after a change has been implemented. Results from testing will be reported in the issue tracker.**
+&ensp;&ensp;**Functionality will be properly tested before and after a change has been implemented. Results from testing will be reported in the issue tracker.**
 
 ## &ensp; 7.3 Responsibilities
 &ensp;&ensp;&ensp;&ensp; _(Identify the groups responsible for managing, designing, preparing, executing, witnessing, checking, and resolving test activities. These groups may include the developers, testers, operations staff, technical support staff, data administration staff, and the user staff.) _
 
-**Developers will be designing, executing, witnessing, checking, and resolving all test activities if applicable.**
+&ensp;&ensp;**Developers will be designing, executing, witnessing, checking, and resolving all test activities if applicable.**
 
 ## &ensp; 7.4 Resources
 &ensp;&ensp;&ensp;&ensp; _(Identify the resources allocated for the performance of testing tasks. Identify the organizational elements or individuals responsible for performing testing activities. Assign specific responsibilities. Specify resources by category. If automated tools are to be used in testing, specify the source of the tools, availability, and the usage requirements.)_
 
-**All developers will be using Eclipse to code and test the application. All developers are responsible for finding bugs and areas where enhancements can be made. Developers will also be expected to document their changes and findings.**
+&ensp;&ensp;**All developers will be using Eclipse to code and test the application. All developers are responsible for finding bugs and areas where enhancements can be made. Developers will also be expected to document their changes and findings.**
 
 ## &ensp; 7.5 Schedule
 &ensp;&ensp;&ensp;&ensp; _(Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)_
@@ -260,23 +256,23 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 ## &ensp; 8.3 Security
 &ensp;&ensp;&ensp;&ensp; _(Identify the testing environment security and asset protection requirements.)_
 
-**The code for the project along with any changes made will be hosted on a private Git repository that only developers will have access to.**
+&ensp;&ensp;**The code for the project along with any changes made will be hosted on a private Git repository that only developers will have access to.**
 
 ## &ensp; 8.4 Tools
 &ensp;&ensp;&ensp;&ensp; _(Identify the special software tools, techniques, and methodologies employed in the testing efforts. The purpose and use of each tool shall be described. Plans for the acquisition, training, support, and qualification for each tool or technique.)_
 
-**The primary unit testing tool we will use is JUnit. We will also use Eclipse plugins such as FindBugs, CodePro, JDeodorant, as means to find where bugs can be fixed and enhanced can be made.**
+&ensp;&ensp;**The primary unit testing tool we will use is JUnit. We will also use Eclipse plugins such as FindBugs, CodePro, JDeodorant, as means to find where bugs can be fixed and enhanced can be made.**
 
 ## &ensp; 8.5 Risks and Assumptions
 &ensp;&ensp;&ensp;&ensp; _(Identify significant constraints on testing such as test item availability, test resource availability, and time constraints. Identify the risks and assumptions associated with testing tasks including schedule, resources, approach and documentation. Specify a contingency plan for each risk factor.)_
 
-**A constraint for the team would be that team members have limited knowledge of the game and how it functions. Risks would be changing something in the code that could negatively impact the functionality of the game. The deadline of a month after the project was received is another constraint. Tests that were included with the project is also limited or sparse.**
+&ensp;&ensp;**A constraint for the team would be that team members have limited knowledge of the game and how it functions. Risks would be changing something in the code that could negatively impact the functionality of the game. The deadline of a month after the project was received is another constraint. Tests that were included with the project is also limited or sparse.**
 
 # 9. CHANGE MANAGEMENT PROCEDURES
 
 &ensp;&ensp; _(Identify the software test plan change management process. Define the change initiation, change review, and change authorization process.)_
 
-**Given the size of the team, each team member has the authority to introduce and implement changes as they see fit. The procedure for any changes to the project will be as follows:**
+&ensp;&ensp;**Given the size of the team, each team member has the authority to introduce and implement changes as they see fit. The procedure for any changes to the project will be as follows:**
 
 **1. A GitHub issue is opened for the change.**  
 **2. The change is implemented.**  
