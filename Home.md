@@ -33,6 +33,8 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	4	| 5/13/2017	| Added 2.1 			| Alfredo Guillen |
 | 	5	| 5/14/2017	| Added 9 			| EJ Reilly       |
 | 	6	| 5/14/2017	| Added 7.2, 7.3 		| Andrew Shin     |
+| 	7	| 5/15/2017	| Added Intro & Background	| Andrew Shin     |
+
 
 ### TABLE OF CONTENTS
 
@@ -68,7 +70,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 &ensp;&ensp; _The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP._
 
-&ensp;&ensp; **FreeCol is a turn-based strategy game based on the old game Colonization, and similar to Civilization. The objective of the game is to create an independent nation.**
+&ensp;&ensp; **FreeCol is a turn-based strategy game based on the old game Colonization, and similar to Civilization. The objective of the game is to create an independent nation. The FreeCol team aims to create an Open Source version of Colonization that was released under the GPL**
 
 ## &ensp; 1.1 Objectives 
 &ensp;&ensp;&ensp;&ensp; _(Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.)_  
