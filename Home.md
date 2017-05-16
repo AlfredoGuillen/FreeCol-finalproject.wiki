@@ -68,10 +68,19 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 &ensp;&ensp; _The Introduction section of the Software Test Plan (STP) provides an overview of the project and the product test strategy, a list of testing deliverables, the plan for development and evolution of the STP, reference material, and agency definitions and acronyms used in the STP._
 
-&ensp;&ensp; The Software Test Plan (STP) is designed to prescribe the scope, approach, resources, and schedule of all testing activities. The plan must identify the items to be tested, the features to be tested, the types of testing to be performed, the personnel responsible for testing, the resources and schedule required to complete testing, and the risks associated with the plan.
+&ensp;&ensp; **FreeCol is a turn-based strategy game based on the old game Colonization, and similar to Civilization. The objective of the game is to create an independent nation.**
 
 ## &ensp; 1.1 Objectives 
-&ensp;&ensp;&ensp;&ensp; _(Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.)_
+&ensp;&ensp;&ensp;&ensp; _(Describe, at a high level, the scope, approach, resources, and schedule of the testing activities. Provide a concise summary of the test plan objectives, the products to be delivered, major work activities, major work products, major milestones, required resources, and master high-level schedules, budget, and effort requirements.)_  
+
+**The goal is to improve the quality of the application. The way we accomplish this is by first seeing how the game works, and then analyzing the code for particular feature one at a time. We will be approaching this in a 'bottom-up' way, meaning that we will look how small pieces of code will produce a result. We will improve the quality of the application by fixing any bugs or code smells that we can find. By doing this, we will strengthen the code to have it such that the code will is readable and reliable.**  
+
+**Another major goal would be to implement a new feature for the game. A feature that we think will improve the game and make it more enjoyable for the user.**  
+
+**We will make use of the documents already available to us for the application, and use an issue tracker so developers will know of bugs or potential areas that need improvement.**  
+
+**Each member will have the same roles and the goal will be reached through a shared effort of all of the developers.**  
+
 
 ## &ensp; 1.2 Testing Strategy 
 &ensp;&ensp;&ensp;&ensp; Testing is the process of analyzing a software item to detect the differences between existing and required conditions and to evaluate the features of the software item. 
