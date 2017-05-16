@@ -35,6 +35,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	6	| 5/14/2017	| Added 7.2, 7.3 		| Andrew Shin     |
 | 	7	| 5/15/2017	| Added Intro & Background and features to be tested	| Andrew Shin     |
 | 	8	| 5/16/2017	| Added Test Items	| Andrew Shin     |
+| 	9	| 5/14/2017	| Added onto 7.3, 7.5 		| EJ Reilly       |
 
 
 ### TABLE OF CONTENTS
@@ -226,6 +227,15 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 ## &ensp; 7.5 Schedule
 &ensp;&ensp;&ensp;&ensp; _(Identify the high level schedule for each testing task. Establish specific milestones for initiating and completing each type of test activity, for the development of a comprehensive plan, for the receipt of each test input, and for the delivery of test output. Estimate the time required to do each test activity.)_
+
+| Target Date	|                   Task                |
+|:-------------:| -------------------------------------:|
+| 5/3/2017	| Setup Project Repository/Wiki	        |
+| 5/4/2017	| Get Familiarized with Project	        |
+| 5/6/2017	| Identify/Prioritize Test Items	|
+| 5/7/2017	| Create tests for tests items	        |
+| 5/10/2017	| Execute and refine tests	        |
+| 5/16/2017	| Final touches           	        |
 
 &ensp;&ensp;&ensp;&ensp; _(When planning and scheduling testing activities, it must be recognized that the testing process is iterative based on the testing task dependencies.)_
 
