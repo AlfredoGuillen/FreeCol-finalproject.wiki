@@ -33,7 +33,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	4	| 5/13/2017	| Added 2.1 			| Alfredo Guillen |
 | 	5	| 5/14/2017	| Added 9 			| EJ Reilly       |
 | 	6	| 5/14/2017	| Added 7.2, 7.3 		| Andrew Shin     |
-| 	7	| 5/15/2017	| Added Intro & Background	| Andrew Shin     |
+| 	7	| 5/15/2017	| Added Intro & Background and features to be tested	| Andrew Shin     |
 
 
 ### TABLE OF CONTENTS
@@ -114,9 +114,6 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 &ensp;&ensp;&ensp;&ensp; _(Specify the plans for producing both scheduled and unscheduled updates to the Software Test Plan (change management). Methods for distribution of updates shall be specified along with version control and configuration management requirements must be defined.)_
 
 &ensp;&ensp;&ensp;&ensp; Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.
-
-## &ensp; 1.4 Definitions and Acronyms 
-&ensp;&ensp;&ensp;&ensp; _(Specify definitions of all terms and agency acronyms required to properly interpret the Software Test Plan. Reference may be made to the Glossary of Terms on the IRMC web page.)_
 
 # 2.	TEST ITEMS
 &ensp;&ensp; _(Specify the test items included in the plan. Supply references to the following item documentation:_
