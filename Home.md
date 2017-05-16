@@ -34,6 +34,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	5	| 5/14/2017	| Added 9 			| EJ Reilly       |
 | 	6	| 5/14/2017	| Added 7.2, 7.3 		| Andrew Shin     |
 | 	7	| 5/15/2017	| Added Intro & Background and features to be tested	| Andrew Shin     |
+| 	8	| 5/16/2017	| Added Test Items	| Andrew Shin     |
 
 
 ### TABLE OF CONTENTS
@@ -79,60 +80,53 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 
 **Another major goal would be to implement a new feature for the game. A feature that we think will improve the game and make it more enjoyable for the user.**  
 
-**We will make use of the documents already available to us for the application, and use an issue tracker so developers will know of bugs or potential areas that need improvement.**  
-
 **Each member will have the same roles and the goal will be reached through a shared effort of all of the developers.**  
 
 
 ## &ensp; 1.2 Testing Strategy 
 &ensp;&ensp;&ensp;&ensp; Testing is the process of analyzing a software item to detect the differences between existing and required conditions and to evaluate the features of the software item. 
 
-&ensp;&ensp;&ensp;&ensp; _(This may appear as a specific document (such as a Test Specification), or it may be part of the organization's standard test approach. For each level of testing, there should be a test plan and an appropriate set of deliverables. The test strategy should be clearly defined and the Software Test Plan acts as the high-level test plan. Specific testing activities will have their own test plan. Refer to section 5 of this document for a detailed list of specific test plans.)_
+&ensp;&ensp;&ensp;&ensp; _(This may appear as a specific document (such as a Test Specification), or it may be part of the organization's standard test approach. For each level of testing, there should be a test plan and an appropriate set of deliverables. The test strategy should be clearly defined and the Software Test Plan acts as the high-level test plan. Specific testing activities will have their own test plan. Refer to section 5 of this document for a detailed list of specific test plans.)_  
 
-&ensp;&ensp;&ensp;&ensp;		Specific test plan components include:
+**We will make use of the documents already available to us for the application, and use an issue tracker so developers will know of bugs or potential areas that need improvement.**  
 
-&ensp;&ensp;&ensp;&ensp; _•	Purpose for this level of test,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Items to be tested,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Features to be tested,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Features not to be tested,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Management and technical approach,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Pass / Fail criteria,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Individual roles and responsibilities,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Milestones,_
-
-&ensp;&ensp;&ensp;&ensp; _•	Schedules, and_
-
-&ensp;&ensp;&ensp;&ensp; _•	Risk assumptions and constraints._
 ## &ensp; 1.3 Scope 
 &ensp;&ensp;&ensp;&ensp; _(Specify the plans for producing both scheduled and unscheduled updates to the Software Test Plan (change management). Methods for distribution of updates shall be specified along with version control and configuration management requirements must be defined.)_
 
-&ensp;&ensp;&ensp;&ensp; Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.
+&ensp;&ensp;&ensp;&ensp; Testing will be performed at several points in the life cycle as the product is constructed. Testing is a very 'dependent' activity. As a result, test planning is a continuing activity performed throughout the system development life cycle. Test plans must be developed for each level of product testing.  
+
+****
 
 # 2.	TEST ITEMS
 &ensp;&ensp; _(Specify the test items included in the plan. Supply references to the following item documentation:_
 
-&ensp;&ensp; _•	Requirements specification,_
+&ensp;&ensp; _•	Requirements specification:_  
 
-&ensp;&ensp; _•	Design specification,_
+&ensp;&ensp;**http://www.freecol.org/about.html**
 
-&ensp;&ensp; _•	Users guide,_
+&ensp;&ensp; _•	Design specification:_  
 
-&ensp;&ensp; _•	Operations guide,_
+&ensp;&ensp;**http://www.freecol.org/documentation/javadoc.html**
 
-&ensp;&ensp; _•	Installation guide,_
+&ensp;&ensp; _•	Users guide:_  
 
-&ensp;&ensp; _•	Features (availability, response time),_
+&ensp;&ensp;**http://www.freecol.org/documentation/freecol-user-manual.html**
 
-&ensp;&ensp; _•	Defect removal procedures, and_
+&ensp;&ensp; _•	Operations guide:_  
 
-&ensp;&ensp; _•	Verification and validation plans.)_ 
+&ensp;&ensp;**http://www.freecol.org/documentation/freecol-user-manual.html**
+
+&ensp;&ensp; _•	Installation guide:_  
+
+&ensp;&ensp;**http://www.freecol.org/download.html**
+
+&ensp;&ensp; _•	Features (availability, response time):_
+
+&ensp;&ensp;**http://www.freecol.org/roadmap.html**
+
+&ensp;&ensp; _•	Defect removal procedures, and verification and validation plans:_  
+
+&ensp;&ensp;**http://www.freecol.org/how-to-contribute.html**
 
 ## &ensp; 2.1 Program Modules 
 &ensp;&ensp;&ensp;&ensp; _(Outline testing to be performed by the developer for each module being built.)_
