@@ -35,7 +35,7 @@ ___________This document is an annotated outline for a Software Test Plan, adapt
 | 	6	| 5/14/2017	| Added 7.2, 7.3 		| Andrew Shin     |
 | 	7	| 5/15/2017	| Added Intro & Background and features to be tested	| Andrew Shin     |
 | 	8	| 5/16/2017	| Added Test Items	| Andrew Shin     |
-| 	9	| 5/14/2017	| Added onto 7.3, 7.5 		| EJ Reilly       |
+| 	9	| 5/16/2017	| Added onto 7.3, 7.5 		| EJ Reilly       |
 
 
 ### TABLE OF CONTENTS
